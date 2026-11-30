@@ -19,7 +19,7 @@
 
 ## Сборка и запуск
 
-1. Клонируйте репозиторий:
+1. Клонируйте репозиторий или просто распакуйке собранный архив из релизов
    ```bash
    git clone https://github.com/<your-username>/OneCBackupDownloader.git
    cd OneCBackupDownloader
